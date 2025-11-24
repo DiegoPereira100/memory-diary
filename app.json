@@ -1,0 +1,40 @@
+{
+  "expo": {
+    "name": "Diário de Recordações",
+    "slug": "diario-recordacoes",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "jsEngine": "hermes",
+    "updates": {
+      "fallbackToCacheTimeout": 0
+    },
+    "runtimeVersion": {
+      "policy": "sdkVersion"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "androidNavigationBar": {
+      "backgroundColor": "#040B1D",
+      "barStyle": "light-content"
+    },
+    "android": {
+      "package": "com.example.diariorecordacoes",
+      "permissions": [
+        "CAMERA",
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION",
+        "READ_CALENDAR",
+        "WRITE_CALENDAR"
+      ]
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.example.diariorecordacoes",
+      "infoPlist": {
+        "NSCameraUsageDescription": "Diário de Recordações precisa da câmera para registrar evidências.",
+        "NSLocationWhenInUseUsageDescription": "Diário de Recordações usa sua localização para contextualizar cada anotação.",
+        "NSCalendarsUsageDescription": "Diário de Recordações agenda lembretes das suas anotações no calendário."
+      }
+    }
+  }
+}

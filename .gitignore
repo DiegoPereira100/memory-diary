@@ -1,0 +1,24 @@
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Node modules
+node_modules/
+
+# Expo
+.expo/
+.expo
+.expo-shared/
+
+# Metro
+.haste/
+.expo/packager-info.json
+.expo/settings.json
+
+# VS Code
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
